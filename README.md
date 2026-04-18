@@ -1,20 +1,99 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 📊 ROI Calculator — Decision-Making Tool
 
-# Run and deploy your AI Studio app
+> A simple yet powerful tool to evaluate the return on investment and make data-driven product/business decisions.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1yMNImvQEd92fA_7xcHg9qzjoh2AfFBrJ
+## 🧠 What is this?
 
-## Run Locally
+This ROI Calculator helps users quickly determine whether an investment, feature, or initiative is worth pursuing.
 
-**Prerequisites:**  Node.js
+Instead of guessing, users can:
 
+* Quantify returns
+* Compare outcomes
+* Make informed decisions
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## ⚡ Why I Built This
+
+In product and business decisions, one common problem is:
+
+❌ Ideas are evaluated based on intuition
+❌ No clear way to measure expected returns
+
+So I built a tool that:
+
+* Simplifies ROI calculation
+* Encourages **data-driven thinking**
+* Helps prioritize better decisions
+
+---
+
+## 📐 How It Works
+
+The calculator uses the standard ROI formula:
+
+[
+ROI = \frac{Gain - Cost}{Cost} \times 100
+]
+
+Users input:
+
+* Initial Investment (Cost)
+* Expected Return (Gain)
+
+And get:
+
+* ROI percentage
+* Clear indication of profitability
+
+---
+
+## 🚀 Key Features
+
+* 📊 Instant ROI calculation
+* ⚡ Simple and intuitive UI
+* 🎯 Helps evaluate product features / business ideas
+* 💡 Useful for PMs, founders, and analysts
+
+---
+
+## 🛠️ Built With
+
+* HTML
+* TypeScript
+* Basic logic for financial calculation
+
+---
+
+## 🧪 Product Thinking Behind This
+
+This project reflects:
+
+* 📊 Data-driven decision making
+* 🧠 Translating business concepts into tools
+* ⚡ Building simple MVPs to solve real problems
+
+---
+
+## 🔮 Future Improvements
+
+* Compare multiple investments
+* Add time-based ROI (monthly/yearly)
+* Visualization (charts & graphs)
+* Scenario simulation
+
+---
+
+## 💭 Insight
+
+> “Good product decisions are not made on opinions, but on measurable outcomes.”
+
+---
+
+## 📌 Author
+
+**Prudhvi Sriram**
+Aspiring Product Manager | 0 → 1 Builder
